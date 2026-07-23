@@ -1,0 +1,55 @@
+<html>
+<head>
+<title>Hridhaan's Cyber Blogs</title>
+<script>
+
+
+var myBlogPosts = [
+    { day: "July 23", text: "been thinking abt makin a network jammer in hardware fr fr. sadly dont have the time rn (n prob shouldnt lol) so just gonna keep it as an idea for now. maybe one day!!" },
+    { day: "July 21", text: "found a sus email today saying i won a free laptop lolll. did NOT click it. reported it instead, felt like a real hacker ngl." },
+    
+];
+
+</script>
+</head>
+
+<body>
+
+<h1>~ HRIDHAAN'S CYBER BLOGS ~</h1>
+
+<p>welcome to my corner of the internet, this is where i write down ALL my cyber adventures, mistakes, n lessons learned!!</p>
+
+<hr>
+
+<p>Contact me: hi@hridhaan.me</p>
+
+<hr>
+
+<ul id="blogPlace">
+</ul>
+
+<script>
+function showBlogs() {
+
+    var blogArea = document.getElementById("blogPlace");
+
+    if (myBlogPosts.length == 0) {
+        blogArea.innerHTML = "<li>(no blogs yet come back LATER SILLY!!)</li>";
+        return;
+    }
+
+    var allBlogsHtml = "";
+
+    for (var i = 0; i < myBlogPosts.length; i++) {
+        allBlogsHtml = allBlogsHtml + "<li><em>" + myBlogPosts[i].day + ":</em> " + myBlogPosts[i].text + "</li>";
+    }
+
+    blogArea.innerHTML = allBlogsHtml;
+}
+
+showBlogs();
+
+</script>
+
+</body>
+</html>
